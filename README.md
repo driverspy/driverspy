@@ -26,9 +26,9 @@ I build things for the web, for Discord and for my homelab — mostly in **TypeS
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-season.svg" />
-  <img alt="3D contribution graph" src="profile-3d-contrib/profile-night-view.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/driverspy/driverspy/output/profile-night-view.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/driverspy/driverspy/output/profile-season.svg" />
+  <img alt="3D contribution graph" src="https://raw.githubusercontent.com/driverspy/driverspy/output/profile-night-view.svg" width="100%" />
 </picture>
 
 ---
