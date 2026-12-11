@@ -1,16 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img src="assets/header-dark.svg" width="100%" alt="driverspy – hobby developer building web apps, Discord bots and self-hosted tools" />
-</picture>
-
-<br />
-
-I build things for the web, for Discord and for my homelab — mostly in **TypeScript**, mostly running in **Docker** on hardware I own.
-
-- 🏠 Running a self-hosted homelab on Linux
-- 🌐 More about me at **[keee.vin](https://keee.vin)**
-
 ### Stack
 
 <a href="https://skillicons.dev">
